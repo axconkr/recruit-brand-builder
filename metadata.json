@@ -1,0 +1,7 @@
+{
+  "name": "Question for Site Build",
+  "description": "A sophisticated multi-step survey application designed to collect high-level branding and recruitment strategy information from clients, featuring AI-assisted copywriting and professional UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
